@@ -6,6 +6,7 @@
 size = Vector2(126, 126)
 
 [node name="Player" type="RigidBody2D" unique_id=53905638]
+gravity_scale = 0.5
 lock_rotation = true
 metadata/_edit_group_ = true
 

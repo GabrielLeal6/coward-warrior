@@ -1,0 +1,3 @@
+first tap againtst a wall when moving: stop and hover around it for a bit
+second tap launches the player in the direction they want
+stationary always launches the player in the direction they want
