@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://m7t4if2avqly"]
+
+[ext_resource type="Texture2D" uid="uid://qaob5g6xlyam" path="res://sprites/slash.png" id="1_bf50k"]
+[ext_resource type="Script" uid="uid://db2qwjw4gqoci" path="res://slash.gd" id="1_tocf0"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_p5jws"]
+radius = 12.190477
+height = 40.32759
+
+[node name="Slash" type="Node2D" unique_id=758794608]
+scale = Vector2(2.25, 4)
+script = ExtResource("1_tocf0")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1756230227]
+texture_filter = 1
+texture = ExtResource("1_bf50k")
+
+[node name="area2d" type="Area2D" parent="." unique_id=398478930]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="area2d" unique_id=920304746]
+position = Vector2(-3.5555558, -2)
+scale = Vector2(1.75, 1.16)
+shape = SubResource("CapsuleShape2D_p5jws")
+
+[connection signal="body_entered" from="area2d" to="." method="_on_area_2d_body_entered"]

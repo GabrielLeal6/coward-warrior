@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://d3dvg1pkbih11"]
+
+[ext_resource type="Texture2D" uid="uid://h5d1kx3wt2kp" path="res://icon.svg" id="1_8ryga"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_epa68"]
+size = Vector2(126, 126)
+
+[node name="spike" type="StaticBody2D" unique_id=1872689048 groups=["hittable"]]
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=258140080]
+modulate = Color(1.1291975, 0.20481694, 0.20481694, 1)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_8ryga")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=332366805]
+visible = false
+scale = Vector2(0.6, 0.6)
+shape = SubResource("RectangleShape2D_epa68")

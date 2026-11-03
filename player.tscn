@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bbdsf30jbcvfl"]
+
+[ext_resource type="Texture2D" uid="uid://h5d1kx3wt2kp" path="res://icon.svg" id="1_4flbx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_epa68"]
+size = Vector2(126, 126)
+
+[node name="Player" type="RigidBody2D" unique_id=53905638]
+lock_rotation = true
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1776127184]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_4flbx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1910515397]
+visible = false
+scale = Vector2(0.6, 0.6)
+shape = SubResource("RectangleShape2D_epa68")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1525940228]
